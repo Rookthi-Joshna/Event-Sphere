@@ -279,10 +279,10 @@ npm run dev
 
 ## 👩‍💻 Author
 
-**Akhila Pedapudi**
-- GitHub: [@pedapudiakhila](https://github.com/pedapudiakhila)
-- Email: akhilapedapudi19@gmail.com
-- LinkedIn: [pedapudi-akhila-19nov2005](https://linkedin.com/in/pedapudi-akhila-19nov2005)
+**G Rookthi Joshna**
+- GitHub: (https://github.com/Rookthi-Joshna)
+- Email: rookthijoshna1234@gmail.com
+- LinkedIn: https://www.linkedin.com/in/g-rookthi-joshna/
 
 ---
 
