@@ -41,11 +41,6 @@ EventSphere is a full-stack event management platform built for seamless event d
 - Cancel registration anytime (auto-frees the seat)
 - Native share sheet (WhatsApp, X, Facebook, copy link) on event pages
 
-### 💳 Payments
-- **Razorpay** integration for paid events — UPI, cards, netbanking
-- Cryptographically signed payment verification (no registration is created until the signature is validated server-side)
-- Seats and registrations are only confirmed after successful payment
-
 ### 🔔 Notifications
 - In-app notification center with unread badge count
 - Users notified on registration confirmation, cancellation, and event updates
@@ -235,12 +230,6 @@ npm run dev
 | GET | `/api/registrations/my` | Get my registrations |
 | GET | `/api/registrations/all` | Get all registrations *(Admin only)* |
 | DELETE | `/api/registrations/:id` | Cancel a registration |
-
-### Payments
-| Method | Endpoint | Description |
-|--------|----------|-------------|
-| POST | `/api/payments/create-order` | Create a Razorpay order for a paid event |
-| POST | `/api/payments/verify` | Verify payment signature & confirm registration |
 
 ### Notifications
 | Method | Endpoint | Description |
